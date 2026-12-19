@@ -1,0 +1,9 @@
+{
+  "water": {
+    "display_name": "Water",
+    "property_model": "temperature_interpolation",
+    "reference_pressure_atm": 1.0,
+    "temperature_range_c": [0, 100],
+    "source_note": "Representative tabulated liquid-water density and dynamic viscosity at 1 atm."
+  }
+}

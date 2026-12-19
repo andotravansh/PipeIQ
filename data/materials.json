@@ -1,0 +1,7 @@
+{
+  "PVC": {"roughness_m": 1.5e-6, "roughness_source": "Representative smooth plastic pipe value; editable assumption", "note": "PVC internal roughness varies with product, joints and ageing."},
+  "Stainless steel": {"roughness_m": 1.5e-5, "roughness_source": "Representative commercial stainless value; drawn tubing may be smoother", "note": "Grade, finish and fabrication affect the internal surface."},
+  "Copper": {"roughness_m": 1.5e-6, "roughness_source": "Representative drawn copper tubing value", "note": "Tube condition and manufacturing finish affect roughness."},
+  "Galvanized iron": {"roughness_m": 1.5e-4, "roughness_source": "Representative galvanized iron/steel value", "note": "Corrosion, scale and age can increase roughness materially."},
+  "HDPE": {"roughness_m": 1.5e-6, "roughness_source": "Representative smooth plastic pipe value; editable assumption", "note": "Actual bore condition and manufacturing standard should be checked."}
+}
